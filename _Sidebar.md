@@ -1,5 +1,20 @@
 # About Project
 <details open>
+<summary><a href="./#-홍대입구팀" target="_blank">👋 프로젝트 소개</a></summary>
+
+  - [🚍 홍대입구팀]('./#-홍대입구팀')
+
+  <details>
+    <summary><a href="./#-버니즈페이지" target="_blank">🐰 버니즈페이지</summary>
+
+    - [🎯 프로젝트 목적]('./#-프로젝트-목적')
+    - [🎨 프로젝트 기획 및 디자인]('./#-프로젝트-기획-및-디자인')
+    - [📺 미리보기]('./#-미리보기')
+  </details>
+</details>
+
+# About Project
+<details open>
 <summary>👋 프로젝트 소개</summary>
 
 - [🚍 홍대입구팀]('./#-홍대입구팀')
