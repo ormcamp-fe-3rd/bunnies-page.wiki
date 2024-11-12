@@ -1,4 +1,4 @@
-### About Project
+# About Project
 <details open>
 <summary>👋 프로젝트 소개</summary>
 
@@ -29,7 +29,7 @@
 
 ***
 
-### How we did
+# How we did
 <details open>
 <summary>📌 규칙</summary>
 
